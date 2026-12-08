@@ -1,0 +1,26 @@
+@font-face{font-family:Pixel;src:url(assets/pixel-ua.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ded7c9;color:#3d372d;font:20px/1.5 Pixel,monospace;text-align:center;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:url(assets/bg_icon.png) 0 0/128px;image-rendering:pixelated;opacity:.35;z-index:-1;animation:drift 20s linear infinite}
+@keyframes drift{to{background-position:128px 128px}}
+img{image-rendering:pixelated}
+main{max-width:640px;margin:auto;padding:32px 16px 64px}
+header{display:flex;flex-direction:column;align-items:center;gap:16px}
+.flower{width:min(320px,80%)}
+h1{font-size:clamp(28px,7vw,44px);line-height:1.2}
+h2{font-size:32px;margin:48px 0 16px}
+.moods{display:flex;gap:8px;width:100%;justify-content:center}
+.moods button{background:none;border:0;cursor:pointer;flex:0 1 72px}
+.moods img{width:100%;display:block}
+.moods button:hover,.moods [aria-pressed=true]{transform:translateY(-8px)}
+.button{width:300px;height:150px;display:grid;place-items:center;padding-bottom:18px;background:url(assets/button.png) center/100% 100%;image-rendering:pixelated;color:inherit;text-decoration:none;font-size:28px}
+.button[hidden]{display:none}
+.button:active{transform:translateY(6px)}
+ul{list-style:none;display:grid;gap:14px}
+.row{display:block;position:relative;aspect-ratio:192/36;container-type:inline-size;color:#fff;text-decoration:none;text-align:left;text-shadow:2px 2px 0 #0007}
+.row img{width:100%;height:100%;display:block}
+.row span{position:absolute;left:21%;right:14%;top:10%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:5.5cqw}
+.row small{display:block;font-size:3.6cqw}
+.row:hover{transform:translateX(6px)}
+a:focus-visible,button:focus-visible{outline:4px solid #0417ee;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
