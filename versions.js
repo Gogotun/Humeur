@@ -1,5 +1,11 @@
 window.VERSIONS = [
   {
+    file: "Humeur v0.3.apk",
+    date: "08.12.2026",
+    size: "27.2 MB",
+    url: "https://github.com/Gogotun/Humeur/releases/download/v0.3/Humeur.apk"
+  },
+  {
     file: "Humeur v0.2.apk",
     date: "08.12.2026",
     size: "27.1 MB",
